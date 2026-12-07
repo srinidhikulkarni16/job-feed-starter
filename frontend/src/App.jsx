@@ -14,7 +14,6 @@ function App() {
       .catch(console.error);
   }, []);
 
-  // Convert different names of the same city into one name
   const normalizeCity = city => {
     const name = city.trim().toLowerCase();
 
@@ -44,7 +43,6 @@ function App() {
 
   const fresherJobs = jobs.filter(job => isFresher(job.experience));
 
-  // Create unique city names
   const cities = [
     "All",
     ...new Map(
@@ -58,7 +56,6 @@ function App() {
     ).values()
   ];
 
-  // Filter jobs
   const filtered = fresherJobs
     .filter(job =>
       (city === "All" || normalizeCity(job.city) === normalizeCity(city)) &&
