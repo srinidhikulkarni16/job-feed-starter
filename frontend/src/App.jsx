@@ -77,19 +77,24 @@ function App() {
 
       <section className="hero">
         <span className="tag">YOUR CAREER STARTS HERE</span>
+
         <h1>Every big career starts with a <span>first step.</span></h1>
+
         <p>Discover opportunities made for freshers. Find your place, build your future.</p>
+
         <a href="#jobs" className="hero-btn">Explore Opportunities</a>
       </section>
 
       <main id="jobs">
         <div className="section-heading">
+
           <div>
             <span className="tag">FRESHER OPPORTUNITIES</span>
             <h2>Find your opportunity</h2>
             <p>Explore jobs and take your first step.</p>
           </div>
           <strong>{filtered.length} Jobs</strong>
+          
         </div>
 
         <div className="filters">
